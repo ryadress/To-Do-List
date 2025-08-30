@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>To-Do List Avançada</title>
+
+</head>
+<body>
+<div class="container">
+  <h1>To-Do List Avançada</h1>
+  <div class="counter" id="counter">Tarefas Pendentes: 0</div>
+
+  <form id="task-form">
+    <input type="text" id="task-input" placeholder="Adicionar nova tarefa">
+    <button type="submit">Adicionar</button>
+  </form>
+
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">Todas</button>
+    <button class="filter-btn" data-filter="pending">Pendentes</button>
+    <button class="filter-btn" data-filter="completed">Concluídas</button>
+  </div>
+
+  <ul id="task-list"></ul>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
